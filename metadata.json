@@ -1,0 +1,5 @@
+{
+  "name": "DecoraIA - Diseñador de Interiores",
+  "description": "Una aplicación de diseño de interiores impulsada por IA que permite subir fotos de habitaciones y redecorarlas o modificar su estilo mediante instrucciones de texto.",
+  "requestFramePermissions": []
+}
